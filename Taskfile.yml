@@ -1,0 +1,47 @@
+version: '3'
+
+tasks:
+  default:
+    cmds:
+      - task: --list
+    silent: true
+
+  dev:
+    desc: "Start development server"
+    cmds:
+      - yarn dev
+
+  build:
+    desc: "Build for production"
+    cmds:
+      - yarn build
+
+  preview:
+    desc: "Preview production build"
+    cmds:
+      - yarn preview
+
+  lint:
+    desc: "Run ESLint"
+    cmds:
+      - yarn lint
+
+  lint:fix:
+    desc: "Fix ESLint issues"
+    cmds:
+      - yarn lint:fix
+
+  type-check:
+    desc: "Run TypeScript type checking"
+    cmds:
+      - yarn type-check
+
+  format:
+    desc: "Format code with Prettier"
+    cmds:
+      - yarn format
+
+  format:check:
+    desc: "Check code formatting"
+    cmds:
+      - yarn format:check
